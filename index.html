@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The personal space of Rituraj Thakur — travel, lifestyle, fitness and personal experiences.">
+  <title>Rituraj Thakur — Personal Space</title>
+  <style>
+    :root { color-scheme: light; --ink:#20211f; --muted:#777970; --paper:#f6f5f0; --line:#deded6; --accent:#65715f; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .wrap { width:min(1040px, calc(100% - 44px)); margin:auto; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:26px 0; border-bottom:1px solid var(--line); }
+    .brand { font-size:14px; font-weight:650; letter-spacing:.08em; text-transform:uppercase; }
+    nav a { color:var(--muted); text-decoration:none; font-size:13px; margin-left:22px; }
+    .hero { min-height:68vh; display:flex; flex-direction:column; justify-content:center; padding:80px 0 70px; }
+    .eyebrow { color:var(--accent); font-size:12px; letter-spacing:.18em; text-transform:uppercase; font-weight:650; }
+    h1 { max-width:820px; margin:20px 0 18px; font-size:clamp(48px, 9vw, 100px); line-height:.98; letter-spacing:-.075em; font-weight:600; }
+    .intro { max-width:570px; color:var(--muted); font-size:clamp(16px, 2vw, 19px); line-height:1.7; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+    .button { display:inline-block; padding:13px 19px; border:1px solid var(--ink); border-radius:30px; text-decoration:none; color:var(--ink); font-size:13px; }
+    .button.primary { background:var(--ink); color:white; }
+    section { padding:42px 0; border-top:1px solid var(--line); }
+    .section-label { color:var(--muted); font-size:11px; letter-spacing:.16em; text-transform:uppercase; }
+    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:22px; }
+    .tile { min-height:150px; padding:23px; border:1px solid var(--line); border-radius:5px; background:rgba(255,255,255,.34); }
+    .tile h2 { margin:0 0 9px; font-size:20px; font-weight:550; letter-spacing:-.03em; }
+    .tile p { margin:0; color:var(--muted); font-size:14px; line-height:1.6; }
+    .note { max-width:650px; color:var(--muted); line-height:1.8; }
+    footer { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:25px 0 35px; color:var(--muted); font-size:12px; }
+    footer a { color:var(--ink); text-decoration:none; }
+    @media (max-width:600px) { nav a { margin-left:12px; } .grid { grid-template-columns:1fr; } .hero { min-height:60vh; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Rituraj Thakur</div>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#connect">Connect</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="eyebrow">A personal space</div>
+        <h1>Collecting moments.<br>Finding my way.</h1>
+        <p class="intro">I'm Rituraj Thakur. This is a space for the things I enjoy and the experiences that shape me — travel, lifestyle, fitness and the everyday moments in between.</p>
+        <div class="actions">
+          <a class="button primary" href="https://www.instagram.com/rituraz._18/" target="_blank" rel="noopener noreferrer">Find me on Instagram ↗</a>
+          <a class="button" href="#about">A little about me</a>
+        </div>
+      </div>
+
+      <section id="about">
+        <div class="section-label">01 / About</div>
+        <p class="note">Welcome to my corner of the internet. I share personal experiences, places that leave an impression, and the interests that keep me curious. Nothing complicated — just a growing collection of moments, ideas and memories.</p>
+      </section>
+
+      <section id="interests">
+        <div class="section-label">02 / Things I enjoy</div>
+        <div class="grid">
+          <article class="tile"><h2>Travel</h2><p>New places, open roads and experiences worth remembering.</p></article>
+          <article class="tile"><h2>Lifestyle</h2><p>Everyday snapshots, interests and the little details of life.</p></article>
+          <article class="tile"><h2>Fitness</h2><p>Movement, consistency and enjoying the process of getting better.</p></article>
+          <article class="tile"><h2>Personal experiences</h2><p>Thoughts, lessons and stories collected along the way.</p></article>
+        </div>
+      </section>
+
+      <section id="connect">
+        <div class="section-label">03 / Connect</div>
+        <p class="note">For updates and the latest posts, find me on Instagram.</p>
+        <a class="button primary" href="https://www.instagram.com/rituraz._18/" target="_blank" rel="noopener noreferrer">@rituraz._18 ↗</a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="year">2026</span> Rituraj Thakur</span>
+      <span>Made to grow, one experience at a time.</span>
+    </footer>
+  </div>
+</body>
+</html>
